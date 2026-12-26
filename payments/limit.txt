@@ -1,1 +1,1 @@
-limit = none
+limit = 1000
